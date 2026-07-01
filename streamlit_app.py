@@ -69,7 +69,7 @@ with st.sidebar:
 
     st.divider()
 
-    st.info("Made by Abdullah Ansari")
+    st.info("Made by Deepesh Kumar Pal")
 
 # ==========================================
 # HEADER
